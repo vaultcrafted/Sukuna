@@ -1,0 +1,11 @@
+{
+  "CURSEDKING-SLASH_POWER.title": "Taglio",
+  "CURSEDKING-SLASH_POWER.description": "Il segno di innumerevoli ferite. Alcuni effetti scalano con questi accumuli, o li consumano.",
+  "CURSEDKING-SLASH_POWER.smartDescription": "Il segno di innumerevoli ferite. Alcuni effetti scalano con questi accumuli, o li consumano.",
+  "CURSEDKING-STEADY_MALICE_POWER.title": "Malizia Costante",
+  "CURSEDKING-STEADY_MALICE_POWER.description": "A inizio del tuo turno, applica 1 Taglio a un nemico a caso.",
+  "CURSEDKING-STEADY_MALICE_POWER.smartDescription": "A inizio del tuo turno, applica 1 Taglio a un nemico a caso.",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.title": "Il Trono Sanguinante",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.description": "A inizio del tuo turno, infliggi a tutti i nemici danni pari al loro Taglio.",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.smartDescription": "A inizio del tuo turno, infliggi a tutti i nemici danni pari al loro Taglio."
+}

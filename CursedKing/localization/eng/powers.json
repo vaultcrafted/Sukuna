@@ -1,0 +1,11 @@
+{
+  "CURSEDKING-SLASH_POWER.title": "Slash",
+  "CURSEDKING-SLASH_POWER.description": "A mark of countless wounds. Some effects scale with or consume these stacks.",
+  "CURSEDKING-SLASH_POWER.smartDescription": "A mark of countless wounds. Some effects scale with or consume these stacks.",
+  "CURSEDKING-STEADY_MALICE_POWER.title": "Steady Malice",
+  "CURSEDKING-STEADY_MALICE_POWER.description": "At the start of your turn, apply 1 Slash to a random enemy.",
+  "CURSEDKING-STEADY_MALICE_POWER.smartDescription": "At the start of your turn, apply 1 Slash to a random enemy.",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.title": "The Bleeding Throne",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.description": "At the start of your turn, deal damage to all enemies equal to their own Slash.",
+  "CURSEDKING-THE_BLEEDING_THRONE_POWER.smartDescription": "At the start of your turn, deal damage to all enemies equal to their own Slash."
+}

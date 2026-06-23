@@ -1,0 +1,16 @@
+{
+  "CURSEDKING-CURSED_KING.title": "Sukuna",
+  "CURSEDKING-CURSED_KING.titleObject": "Sukuna",
+  "CURSEDKING-CURSED_KING.description": "A sovereign bound by an ancient curse. Every wound he deals lingers - and every wound he takes feeds his power.",
+  "CURSEDKING-CURSED_KING.pronounObject": "him",
+  "CURSEDKING-CURSED_KING.possessiveAdjective": "his",
+  "CURSEDKING-CURSED_KING.pronounPossessive": "his",
+  "CURSEDKING-CURSED_KING.pronounSubject": "he",
+  "CURSEDKING-CURSED_KING.goldMonologue": "Gold is just another debt to collect.",
+  "CURSEDKING-CURSED_KING.eventDeathPrevention": "Not yet. Not like this.",
+  "CURSEDKING-CURSED_KING.aromaPrinciple": "Bound by an ancient curse, he carves his name into the world one wound at a time.",
+  "CURSEDKING-CURSED_KING.cardsModifierTitle": "Sukuna Cards",
+  "CURSEDKING-CURSED_KING.cardsModifierDescription": "Sukuna cards will now appear in rewards and shops.",
+  "CURSEDKING-CURSED_KING.banter.alive.endTurnPing": "Hurry. The curse grows restless.",
+  "CURSEDKING-CURSED_KING.banter.dead.endTurnPing": "..."
+}

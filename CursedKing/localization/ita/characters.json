@@ -1,0 +1,16 @@
+{
+  "CURSEDKING-CURSED_KING.title": "Sukuna",
+  "CURSEDKING-CURSED_KING.titleObject": "Sukuna",
+  "CURSEDKING-CURSED_KING.description": "Un sovrano legato da un'antica maledizione. Ogni ferita che infligge rimane - e ogni ferita che subisce alimenta il suo potere.",
+  "CURSEDKING-CURSED_KING.pronounObject": "lui",
+  "CURSEDKING-CURSED_KING.possessiveAdjective": "suo",
+  "CURSEDKING-CURSED_KING.pronounPossessive": "suo",
+  "CURSEDKING-CURSED_KING.pronounSubject": "lui",
+  "CURSEDKING-CURSED_KING.goldMonologue": "L'oro e' solo un altro debito da riscuotere.",
+  "CURSEDKING-CURSED_KING.eventDeathPrevention": "Non ancora. Non cosi'.",
+  "CURSEDKING-CURSED_KING.aromaPrinciple": "Legato da un'antica maledizione, scolpisce il suo nome nel mondo una ferita alla volta.",
+  "CURSEDKING-CURSED_KING.cardsModifierTitle": "Carte di Sukuna",
+  "CURSEDKING-CURSED_KING.cardsModifierDescription": "Le carte di Sukuna appariranno ora nelle ricompense e nei negozi.",
+  "CURSEDKING-CURSED_KING.banter.alive.endTurnPing": "Sbrigati. La maledizione si fa irrequieta.",
+  "CURSEDKING-CURSED_KING.banter.dead.endTurnPing": "..."
+}

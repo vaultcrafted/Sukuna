@@ -1,0 +1,6 @@
+﻿.godot/
+bin/
+obj/
+*.pck
+.vs/
+*.user
